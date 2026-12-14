@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ShreyaParulekar/ShreyaParulekar/main/assets/profile-header.png" width="100%" alt="Shreya Parulekar — Visual Design, Digital Experiences, Creative Technology"/>
+<img src="https://raw.githubusercontent.com/ShreyaParulekar/ShreyaParulekar/af8bc2437b92544e0c181109a69e872aa50189d6/assets/profile-header.svg" width="100%" alt="Shreya Parulekar — Visual Design, Digital Experiences, Creative Technology"/>
 
 <p>
   <a href="https://portfolio-delta-brown-55.vercel.app/">PORTFOLIO</a>
