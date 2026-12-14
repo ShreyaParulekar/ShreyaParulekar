@@ -17,19 +17,21 @@
 ```text
 shreya@creative-space:~$ whoami
 
-BSc IT graduate | visual designer in the making
-I explore the space where design meets technology.
-I like thoughtful interfaces, visual storytelling,
-and turning ideas into useful digital experiences.
+BSc IT graduate with a growing focus on UI/UX and visual design.
+I enjoy shaping ideas into clear, thoughtful digital experiences —
+from wireframes and interfaces to interactive prototypes.
+
+My technology background helps me understand how things work;
+my creative side keeps me exploring how they could feel and look.
 
 shreya@creative-space:~$ currently
-> exploring UI/UX and visual design
-> building and documenting creative projects
-> learning through experimentation
+> strengthening my UI/UX and visual design practice
+> exploring interaction and responsive design
+> creating, refining, and documenting digital projects
 ```
 
 <p align="center">
-  <sub>Design-minded. Curious by default. Always making something.</sub>
+  <sub>Part designer, part tech enthusiast — always curious about what's possible.</sub>
 </p>
 
 <img src="https://raw.githubusercontent.com/ShreyaParulekar/ShreyaParulekar/main/assets/things-ive-made.svg" width="100%" alt="Things I've made"/>
