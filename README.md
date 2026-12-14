@@ -76,9 +76,13 @@ shreya@creative-space:~$ currently
 
 <div align="center">
 
-**DESIGN & PROTOTYPING**
+**DESIGN SKILLS**
 
-Figma&nbsp; · &nbsp;Framer&nbsp; · &nbsp;Canva&nbsp; · &nbsp;Spline
+UI Design&nbsp; · &nbsp;Visual Design&nbsp; · &nbsp;Wireframing&nbsp; · &nbsp;Prototyping&nbsp; · &nbsp;Responsive Design&nbsp; · &nbsp;Colour Theory
+
+**TOOLS**
+
+Figma&nbsp; · &nbsp;Framer&nbsp; · &nbsp;Canva&nbsp; · &nbsp;Photopea&nbsp; · &nbsp;Visual Studio Code
 
 **WEB & DEVELOPMENT**
 
