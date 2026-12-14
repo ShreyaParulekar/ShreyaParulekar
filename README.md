@@ -1,94 +1,109 @@
-<!--
-  Shreya Parulekar | GitHub Profile README
-  Keep this README in the repository named exactly: ShreyaParulekar
--->
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/ShreyaParulekar/ShreyaParulekar/main/assets/profile-header.svg" width="100%" alt="Shreya Parulekar — Visual Design, Digital Experiences, Creative Technology"/>
+
+<p>
+  <a href="https://portfolio-delta-brown-55.vercel.app/">PORTFOLIO</a>
+  &nbsp; ✦ &nbsp;
+  <a href="https://github.com/ShreyaParulekar">GITHUB</a>
+  &nbsp; ✦ &nbsp;
+  <a href="mailto:shreyaaparulekar@gmail.com">SAY HELLO</a>
+</p>
+
+</div>
+
+## `~/ whoami`
+
+```text
+shreya@creative-space:~$ whoami
+
+BSc IT graduate | visual designer in the making
+I explore the space where design meets technology.
+I like thoughtful interfaces, visual storytelling,
+and turning ideas into useful digital experiences.
+
+shreya@creative-space:~$ currently
+> exploring UI/UX and visual design
+> building and documenting creative projects
+> learning through experimentation
+```
+
+<p align="center">
+  <sub>Design-minded. Curious by default. Always making something.</sub>
+</p>
+
+<img src="https://raw.githubusercontent.com/ShreyaParulekar/ShreyaParulekar/main/assets/things-ive-made.svg" width="100%" alt="Things I've made"/>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>01 / LOOKSY</h3>
+      <p><b>Digital safety, made clearer.</b></p>
+      <p>A privacy-first digital safety project bringing together URL, email and QR checks, security insights, and emergency guidance.</p>
+      <p><sub>Next.js · React · TypeScript · Tailwind CSS · Supabase</sub></p>
+      <a href="https://github.com/ShreyaParulekar/Looksy">Repository ↗</a> &nbsp;·&nbsp;
+      <a href="https://looksy-umber.vercel.app/">Live ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>02 / DILETTARE</h3>
+      <p><b>A little world of tiramisu.</b></p>
+      <p>An editorial-inspired dessert brand website with a curated menu, individual flavour pages, and a distinct visual identity.</p>
+      <p><sub>Framer · HTML · CSS · JavaScript</sub></p>
+      <a href="https://github.com/ShreyaParulekar/dilettare-website">Repository ↗</a> &nbsp;·&nbsp;
+      <a href="https://dilettare.antideploy.app/">Live ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>03 / COACH AI</h3>
+      <p><b>Career guidance with an AI layer.</b></p>
+      <p>An AI-assisted career guidance project exploring skill development, industry insights, and entrance-exam roadmaps.</p>
+      <p><sub>Next.js · React · TypeScript · Supabase</sub></p>
+      <a href="https://github.com/ShreyaParulekar/coachai">Repository ↗</a> &nbsp;·&nbsp;
+      <a href="https://coachai-snowy.vercel.app/">Live ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>04 / PORTFOLIO</h3>
+      <p><b>A home for selected work.</b></p>
+      <p>My personal portfolio bringing together selected projects, design explorations, and digital experiences.</p>
+      <p><sub>Visual design · UI/UX · Web</sub></p>
+      <a href="https://portfolio-delta-brown-55.vercel.app/">Explore portfolio ↗</a>
+    </td>
+  </tr>
+</table>
+
+<img src="https://raw.githubusercontent.com/ShreyaParulekar/ShreyaParulekar/main/assets/my-toolbox.svg" width="100%" alt="My toolbox"/>
 
 <div align="center">
 
-  <h1>Hey, I'm Shreya! ✦</h1>
-  <h3>Visual Designer · Creative Thinker · Digital Explorer</h3>
+**DESIGN & PROTOTYPING**
 
-  <p>
-    A BSc IT graduate exploring the intersection of design, creativity, and technology.
-    I enjoy turning ideas into thoughtful digital experiences through visual design,
-    interface exploration, and creative experimentation.
-  </p>
+Figma&nbsp; · &nbsp;Framer&nbsp; · &nbsp;Canva&nbsp; · &nbsp;Spline
 
-  <p>
-    <a href="https://portfolio-delta-brown-55.vercel.app/">Portfolio</a>
-    &nbsp; · &nbsp;
-    <a href="https://github.com/ShreyaParulekar">GitHub</a>
-  </p>
+**WEB & DEVELOPMENT**
+
+HTML&nbsp; · &nbsp;CSS&nbsp; · &nbsp;JavaScript&nbsp; · &nbsp;React&nbsp; · &nbsp;Next.js&nbsp; · &nbsp;TypeScript
+
+**BUILD & COLLABORATION**
+
+Git&nbsp; · &nbsp;GitHub&nbsp; · &nbsp;Supabase
 
 </div>
 
 ---
 
-## whoami — A little about me
-
-- 🎨 Interested in **UI/UX, visual design, and digital experiences**.
-- 🧩 I enjoy exploring how design and technology come together.
-- ✏️ Outside the screen: sketching, reading, and collecting visual inspiration.
-- 🌱 Currently developing my design practice and building projects that help me learn by doing.
-
-## projects — Selected work
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ShreyaParulekar/Looksy">LOOKSY</a></h3>
-      <p>A privacy-first digital safety project that brings together tools for checking suspicious URLs, emails, and QR codes, with security insights and emergency guidance.</p>
-      <p><sub>Next.js · React · TypeScript · Tailwind CSS · Supabase</sub></p>
-      <a href="https://looksy-umber.vercel.app/">Live project ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ShreyaParulekar/dilettare-website">Dilettare</a></h3>
-      <p>An editorial-inspired website concept for a tiramisu dessert brand, featuring a curated menu, individual dessert pages, and brand storytelling.</p>
-      <p><sub>Framer · HTML · CSS · JavaScript</sub></p>
-      <a href="https://dilettare.antideploy.app/">Live project ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ShreyaParulekar/coachai">CoachAI</a></h3>
-      <p>An AI-assisted career guidance project exploring skill development, industry insights, and entrance-exam roadmaps.</p>
-      <p><sub>Next.js · React · TypeScript · Supabase</sub></p>
-      <a href="https://coachai-snowy.vercel.app/">Live project ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://portfolio-delta-brown-55.vercel.app/">Portfolio</a></h3>
-      <p>My personal portfolio: a home for selected projects, design explorations, and work in progress.</p>
-      <p><sub>Web design · Visual storytelling</sub></p>
-      <a href="https://portfolio-delta-brown-55.vercel.app/">Visit portfolio ↗</a>
-    </td>
-  </tr>
-</table>
-
-## toolbox — Tools I explore
-
-**Design & prototyping**
-
-Figma · Framer · Canva · Spline
-
-**Web & development**
-
-HTML · CSS · JavaScript · React · Next.js · TypeScript
-
-**Build & collaboration**
-
-Git · GitHub · Supabase
-
-## offscreen — Beyond the screen
+## `~/ offscreen`
 
 Sketching · Reading · Badminton · Visual inspiration · Creative experiments
 
-## connect — Find me around the web
-
-- **Portfolio:** [portfolio-delta-brown-55.vercel.app](https://portfolio-delta-brown-55.vercel.app/)
-- **GitHub:** [@ShreyaParulekar](https://github.com/ShreyaParulekar)
-
----
-
 <div align="center">
-  <sub>Designed with curiosity. Built one idea at a time. ✦</sub>
+
+<a href="https://portfolio-delta-brown-55.vercel.app/">Portfolio</a>
+&nbsp; ✦ &nbsp;
+<a href="https://github.com/ShreyaParulekar">GitHub</a>
+&nbsp; ✦ &nbsp;
+<a href="mailto:shreyaaparulekar@gmail.com">Email</a>
+
+<sub>Made with curiosity, and a little attention to detail. ✦</sub>
+
 </div>
