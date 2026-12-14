@@ -100,16 +100,22 @@ Git&nbsp; · &nbsp;GitHub&nbsp; · &nbsp;Supabase
 
 ## `~/ offscreen`
 
-Sketching · Reading · Badminton · Visual inspiration · Creative experiments
+A little beyond pixels and prototypes — I enjoy sketching, reading, playing badminton, and finding inspiration in everyday details.
 
 <div align="center">
 
-<a href="https://portfolio-delta-brown-55.vercel.app/">Portfolio</a>
-&nbsp; ✦ &nbsp;
-<a href="https://github.com/ShreyaParulekar">GitHub</a>
-&nbsp; ✦ &nbsp;
-<a href="mailto:shreyaaparulekar@gmail.com">Email</a>
+<sub>CREATIVE INTERESTS</sub>
 
-<sub>Made with curiosity, and a little attention to detail. ✦</sub>
+Sketching &nbsp; ✦ &nbsp; Art &nbsp; ✦ &nbsp; Reading &nbsp; ✦ &nbsp; Badminton &nbsp; ✦ &nbsp; Visual exploration
+
+---
+
+### Let's connect
+
+<a href="https://portfolio-delta-brown-55.vercel.app/">Portfolio ↗</a>
+&nbsp;&nbsp; <a href="https://github.com/ShreyaParulekar">GitHub ↗</a>
+&nbsp;&nbsp; <a href="mailto:parulekarshreyaa@gmail.com">Email ↗</a>
+
+<sub>Thanks for stopping by — stay curious and keep creating. ✦</sub>
 
 </div>
