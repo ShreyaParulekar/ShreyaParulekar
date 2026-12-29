@@ -7,7 +7,7 @@
   &nbsp; ✦ &nbsp;
   <a href="https://github.com/ShreyaParulekar">GITHUB</a>
   &nbsp; ✦ &nbsp;
-  <a href="mailto:shreyaaparulekar@gmail.com">SAY HELLO</a>
+  <a href="mailto:parulekarshreyaa@gmail.com">SAY HELLO</a> 
 </p>
 
 </div>
@@ -47,12 +47,12 @@ shreya@creative-space:~$ currently
       <a href="https://looksy-umber.vercel.app/">Live ↗</a>
     </td>
     <td width="50%" valign="top">
-      <h3>02 / DILETTARE</h3>
+      <h3>02 / DEEKSHAMISU </h3>
       <p><b>A little world of tiramisu.</b></p>
       <p>An editorial-inspired dessert brand website with a curated menu, individual flavour pages, and a distinct visual identity.</p>
       <p><sub>Framer · HTML · CSS · JavaScript</sub></p>
       <a href="https://github.com/ShreyaParulekar/dilettare-website">Repository ↗</a> &nbsp;·&nbsp;
-      <a href="https://dilettare.antideploy.app/">Live ↗</a>
+      <a href="https://deekshamissu.vercel.app/">Live ↗</a>
     </td>
   </tr>
   <tr>
